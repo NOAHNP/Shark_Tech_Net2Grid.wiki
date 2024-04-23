@@ -1,0 +1,2 @@
+Welcome to the Shark_Tech_Net2Grid wiki!
+![image](https://github.com/NOAHNP/Shark_Tech_Net2Grid/assets/99537718/a36be879-1d74-4241-a0cd-457eafbe9ea9)
